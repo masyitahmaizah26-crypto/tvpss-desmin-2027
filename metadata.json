@@ -1,0 +1,6 @@
+{
+  "name": "TVPSS DESMIN 2027 – Crew Management System",
+  "description": "Sistem pengurusan kru produksi TVPSS DESMIN 2027 merangkumi jadual program, penggiliran automatik adil, rekod kehadiran, analitik prestasi dan penjanaan laporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
